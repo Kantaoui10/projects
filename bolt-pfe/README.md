@@ -9,7 +9,7 @@ Application web de gestion administrative d'une division : organigramme (divisio
 | **Backend** | Java 21, Spring Boot 3.4.4, Spring Web, Spring Data JPA, Spring Data REST, Spring Security + JWT (jjwt 0.11.5), Lombok, MySQL |
 | **Frontend** | Angular 18 |
 
-> **Le code source n'est pas publié.** Le projet a été réalisé pour un organisme et son code lui appartient : ce dépôt ne contient que cette fiche et des captures d'écran anonymisées (`screenshots/`).
+> **Le code source n'est pas publié.** Le projet a été réalisé pour un organisme et son code lui appartient : ce dépôt ne contient que cette fiche et des captures d'écran (`screenshots/`, données fictives).
 
 ## Fonctionnalités
 
@@ -60,4 +60,20 @@ exception/       gestionnaire global d'erreurs
 
 ## Captures d'écran
 
-Les captures anonymisées seront ajoutées dans `screenshots/`.
+Captures de l'application avec des données de démonstration fictives.
+
+![authentification](screenshots/authentification.png)
+
+![tableau-de-bord](screenshots/tableau-de-bord.png)
+
+![liste-dossiers](screenshots/liste-dossiers.png)
+
+![consultation-dossier](screenshots/consultation-dossier.png)
+
+![gestion-documents](screenshots/gestion-documents.png)
+
+![calendrier-activites](screenshots/calendrier-activites.png)
+
+![divisions](screenshots/divisions.png)
+
+![services](screenshots/services.png)

@@ -30,7 +30,3 @@ Application full-stack : une API REST Spring Boot et une interface Angular qui l
    ```bash
    cd frontend && npm install && ng serve
    ```
-
-## Captures d'écran
-
-Voir le dossier [`screenshots/`](screenshots) lorsqu'il est présent.
