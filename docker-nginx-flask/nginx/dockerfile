@@ -1,0 +1,8 @@
+# Utilise l'image officielle la plus récente de Nginx
+FROM nginx:latest
+
+# Copie le fichier index.html personnalisé dans le dossier par défaut de Nginx
+COPY index.html /usr/share/nginx/html
+
+# Expose le port 80 pour permettre les requêtes HTTP
+EXPOSE 80

@@ -1,0 +1,37 @@
+# Version de la syntaxe Docker Compose
+version: '3.8'
+
+# Définition des services
+services:
+  # Service Nginx
+  nginx:
+    build: ./nginx # Chemin vers le Dockerfile de Nginx
+    ports:
+      - "80:80" # Mappe le port 80 du host vers le port 80 du conteneur
+    depends_on:
+      - backend # Garantit que le backend Python démarre en premier
+    networks:
+      - app-network # Connecte ce service au réseau personnalisé
+    volumes:
+      - nginx-data:/usr/share/nginx/html # Montage de volume pour persister les fichiers HTML
+
+  # Service Python (Backend Flask)
+  backend:
+    build: ./python # Chemin vers le Dockerfile Python
+    ports:
+      - "5000:5000" # Mappe le port 5000 du host vers le port 5000 du conteneur
+    networks:
+      - app-network # Même réseau que Nginx
+    volumes:
+      - python-data:/app # Montage de volume pour persister le code Python
+
+# Déclaration des volumes persistants
+volumes:
+  nginx-data: # Volume pour les fichiers statiques de Nginx
+  python-data:
+    # Volume pour l'application Python
+
+    # Configuration du réseau personnalisé
+networks:
+  app-network:
+    driver: bridge # Type de réseau pour la communication inter-conteneurs

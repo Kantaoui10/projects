@@ -1,0 +1,20 @@
+# Utilise une image Python légère basée sur Debian Buster
+FROM python:3.9-slim-buster
+
+# Définit le répertoire de travail dans le conteneur
+WORKDIR /app
+
+# Copie le fichier requirements.txt pour installer les dépendances
+COPY requirements.txt .
+
+# Installe les dépendances Python listées dans requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copie le code source de l'application (app.py)
+COPY app.py .
+
+# Commande par défaut pour lancer l'application Flask
+CMD ["python", "app.py"]
+
+# Expose le port 5000 (port par défaut de Flask)
+EXPOSE 5000
